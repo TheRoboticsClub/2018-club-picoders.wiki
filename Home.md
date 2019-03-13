@@ -8,6 +8,4 @@ This is one of our test, we have programmed two modes for our robot. When we was
 
 
 
-**##################################################################################**
-
-Welcome to the 2018-club-picoders wiki!
+**###############################################################################**
