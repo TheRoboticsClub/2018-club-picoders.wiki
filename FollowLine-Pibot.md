@@ -4,5 +4,5 @@ This is one of our test, we have programmed two modes for our robot. When we was
 
 **Here, you can watch a video of the virtual simulation:**
 
-https://www.youtube.com/channel/UCGTh2IOVx2vxvtd_ZmA8P6w
+https://www.youtube.com/watch?v=Hf1GomUK5TY
 
