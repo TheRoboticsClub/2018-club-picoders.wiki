@@ -5,7 +5,7 @@ Line follower exercise is the most common code to begin in the robotics world. T
 FollowLine sensor is in reality two sensors, one of them is an infrared LED and the other is a photoresistor, this two devices allow to the sensor know which color is on the surface where our robot walks. Depending on our code and the color of the surface the robot will behave in one way or the other.
 
 
-<img src="https://github.com/TheRoboticsClub/2018-club-picoders/blob/master/docs/PiBotPics/Linefollowersensor.jpg" width="300" height="300" > 
+<img src="https://github.com/TheRoboticsClub/2018-club-picoders/blob/master/docs/PiBotPics/Linefollowersensor.jpg" width="200" height="200" > 
 image via www.sparkfun.com
 
 
@@ -22,4 +22,4 @@ And don't forget to take your time, don't frustrate yourself if you don't reach 
 
 https://www.youtube.com/watch?v=Hf1GomUK5TY
 
-<img src="https://github.com/TheRoboticsClub/2018-club-picoders/blob/master/docs/PiBotPics/Linefollowersimu.JPG" width="200" height="200" > 
+<img src="https://github.com/TheRoboticsClub/2018-club-picoders/blob/master/docs/PiBotPics/Linefollowersimu.JPG" width="300" height="300" > 
