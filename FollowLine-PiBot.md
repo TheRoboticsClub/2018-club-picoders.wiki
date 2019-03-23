@@ -11,6 +11,8 @@ FollowLine sensor is in reality two sensors, one of them is an infrared LED and 
 image via www.sparkfun.com
 
 
+
+
 **SOFTWARE**
 
 For your code you have to keep in mind two modes for your robot, this is because you will notice doing your exercise the Pibot was out of a bend it was too slow. To solve that you will have created two modes:
