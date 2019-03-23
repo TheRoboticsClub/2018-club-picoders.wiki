@@ -4,6 +4,12 @@ Line follower exercise is the most common code to begin in the robotics world. T
 
 FollowLine sensor is in reality two sensors, one of them is an infrared LED and the other is a photoresistor, this two devices allow to the sensor know which color is on the surface where our robot walks. Depending on our code and the color of the surface the robot will behave in one way or the other.
 
+
+<img src="docs/PiBotPics/Linefollowersensor.jpg" width="200" height="200" > 
+pic via www.sparkfun.com
+
+
+
 For your code you have to keep in mind two modes for your robot, this is because you will notice doing your exercise the Pibot was out of a bend it was too slow. To solve that you will have created two modes:
 
 1) One for bends, where the movement is slower and more precise. You will have to consider some expecifications of your sensors and how it works (read the documentation carefully).
