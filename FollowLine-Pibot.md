@@ -1,8 +1,18 @@
 **Testing "Two modes code" in virtual kibot:**
 
-This is one of our test, we have programmed two modes for our robot. When we was trying our first program, we saw that when the Pibot was out of a bend it was too slow. To solve that we have created two modes, one for bends, where the movement is slower and more precise, and another for straight lines where Pibot is faster.
+FollowLine exercise is the most common code to begin in the robotics world. There are plenty of sensors in the market for all types of microcontrollers and much more ways to solve the famous problem to avoid the robot get out of our tape/awesome circuit.
 
-**Here, you can watch a video of the virtual simulation:**
+FollowLine sensor is in reality two sensors, one of them is an infrared LED and the other is a photoresistor, this two devices allow to the sensor know which color is on the surface where our robot walks. Depending on our code and the color of the surface the robot will behave in one way or the other.
+
+For your code you have to keep in mind two modes for your robot, this is because you will notice doing your exercise the Pibot was out of a bend it was too slow. To solve that you will have created two modes:
+
+1) One for bends, where the movement is slower and more precise. You will have to consider some expecifications of your sensors and how it works (read the documentation carefully).
+
+2) And another for straight lines where Pibot is faster.  
+
+And don't forget to take your time, don't frustrate yourself if you don't reach the answer as quick as your classmates. Keep coding and carry on!
+
+**Here you can take some inspiration, this is a video of the virtual simulation:**
 
 https://www.youtube.com/watch?v=Hf1GomUK5TY
 
