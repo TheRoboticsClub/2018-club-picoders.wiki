@@ -2,7 +2,7 @@
 
 Line follower exercise is the most common code to begin in the robotics world. There are plenty of sensors in the market for all types of microcontrollers and much more ways to solve the famous problem to avoid the robot get out of our tape/awesome circuit.
 
-FollowLine sensor is in reality two sensors, one of them is an infrared LED and the other is a photoresistor, this two devices allow to the sensor know which color is on the surface where our robot walks. Depending on our code and the color of the surface the robot will behave in one way or the other.
+FollowLine sensor is in reality two sensors, one of them is an infrared LED and the other is a photoresistor, this two devices allow to the sensor know which color is on the surface where our robot walks. Depending on your code and the color of the surface the robot will behave in one way or another.
 
 
 <img src="https://github.com/TheRoboticsClub/2018-club-picoders/blob/master/docs/PiBotPics/Linefollowersensor.jpg" width="200" height="200" > 
