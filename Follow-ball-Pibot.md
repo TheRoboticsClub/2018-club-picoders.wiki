@@ -9,6 +9,7 @@ On this simulation, our pibot use its camera (piCam) to follow the ball. To iden
 To find the ball, we have created an algorithm were pibot turn right and forward in a random way until he find the ball with its cam. When pibot has located the ball, it is oriented by placing the ball on the center of the vision turning on itself. Ussing the area returned whit the function "dameObjeto()" calculate the distance and goes forward to follow the ball. 
 
 **SIMULATION**
+
 Here you could find a video simulation about our pibot.
 
 ![ ](2018-club-picoders/docs/PiBotPics/siguepelota.png)
