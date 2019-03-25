@@ -10,5 +10,5 @@ To find the ball, we have created an algorithm were pibot turn right and forward
 
 **SIMULATION**
 
-![](         2018-club-picoders/docs/PiBotPics/siguepelota.png       )
+![picture](2018-club-picoders/docs/PiBotPics/siguepelota.png)
 Here you could find a video simulation about our pibot.
