@@ -13,6 +13,6 @@ Our ChocaGira Pibot code is very simple. When Pibot is near a obstacle, it turn 
 Here you could find a video demonstration about our program.
 
 
-![[video demonstration](https://youtu.be/-AUW7gLjSsk)](2018-club-picoders/docs/PiBotPics/pibot.jpg)
+![ ](2018-club-picoders/docs/PiBotPics/pibot.jpg)
 
 [video demonstration](https://youtu.be/-AUW7gLjSsk)
